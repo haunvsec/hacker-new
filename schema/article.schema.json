@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/haunvsec/hacker-new/schema/article.schema.json",
+  "title": "Security news article",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "id", "source", "source_name", "title", "url", "published_at", "collected_at", "first_seen_at", "content_summary", "topics", "cves", "products", "patch_status", "categories", "source_feed"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "id": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "source": {"type": "string", "enum": ["thehackernews", "bleepingcomputer"]},
+    "source_name": {"type": "string", "minLength": 1},
+    "title": {"type": "string", "minLength": 1},
+    "url": {"type": "string", "format": "uri"},
+    "published_at": {"type": "string"},
+    "collected_at": {"type": "string", "format": "date-time"},
+    "first_seen_at": {"type": "string", "format": "date-time"},
+    "content_summary": {"type": "string", "maxLength": 12000},
+    "topics": {"type": "array", "uniqueItems": true, "items": {"enum": ["vulnerability", "patch"]}, "minItems": 1},
+    "cves": {"type": "array", "uniqueItems": true, "items": {"type": "string", "pattern": "^CVE-[0-9]{4}-[0-9]{4,}$"}},
+    "products": {"type": "array", "items": {"type": "string"}},
+    "patch_status": {"enum": ["reported", "not_reported"]},
+    "categories": {"type": "array", "items": {"type": "string"}},
+    "source_feed": {"type": "string", "format": "uri"}
+  }
+}

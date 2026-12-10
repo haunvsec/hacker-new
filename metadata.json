@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-10T06:41:15.394868Z",
+  "article_count": 28,
+  "sources": {
+    "thehackernews": {
+      "name": "The Hacker News",
+      "url": "https://thehackernews.com/feeds/posts/default"
+    },
+    "bleepingcomputer": {
+      "name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/feed/"
+    }
+  },
+  "crawl_failures": []
+}

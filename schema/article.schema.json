@@ -8,7 +8,7 @@
   "properties": {
     "schema_version": {"const": 1},
     "id": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
-    "source": {"type": "string", "enum": ["thehackernews", "bleepingcomputer"]},
+    "source": {"type": "string", "enum": ["thehackernews", "bleepingcomputer", "cisa_kev"]},
     "source_name": {"type": "string", "minLength": 1},
     "title": {"type": "string", "minLength": 1},
     "url": {"type": "string", "format": "uri"},
@@ -21,6 +21,10 @@
     "products": {"type": "array", "items": {"type": "string"}},
     "patch_status": {"enum": ["reported", "not_reported"]},
     "categories": {"type": "array", "items": {"type": "string"}},
-    "source_feed": {"type": "string", "format": "uri"}
+    "source_feed": {"type": "string", "format": "uri"},
+    "required_action": {"type": "string"},
+    "due_date": {"type": "string"},
+    "known_ransomware_campaign_use": {"type": "string", "enum": ["Known", "Unknown"]},
+    "catalog_version": {"type": "string"}
   }
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T01:32:55.898142Z",
+  "updated_at": "2026-12-11T01:33:30.560110Z",
   "article_count": 1865,
   "sources": {
     "thehackernews": {
@@ -10,7 +10,7 @@
     },
     "bleepingcomputer": {
       "name": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/tag/rce/",
+      "url": "https://www.bleepingcomputer.com/news/security/",
       "selector": "a.nmic"
     },
     "cisa_kev": {

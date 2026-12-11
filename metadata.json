@@ -1,15 +1,17 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T01:29:39.867176Z",
-  "article_count": 1862,
+  "updated_at": "2026-12-11T01:32:55.898142Z",
+  "article_count": 1865,
   "sources": {
     "thehackernews": {
       "name": "The Hacker News",
-      "url": "https://thehackernews.com/feeds/posts/default"
+      "url": "https://thehackernews.com/search/label/Vulnerability",
+      "selector": ".body-post"
     },
     "bleepingcomputer": {
       "name": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/feed/"
+      "url": "https://www.bleepingcomputer.com/tag/rce/",
+      "selector": "a.nmic"
     },
     "cisa_kev": {
       "name": "CISA KEV",
@@ -19,10 +21,5 @@
       "count": 1825
     }
   },
-  "crawl_failures": [
-    {
-      "source": "bleepingcomputer",
-      "error": "403 Client Error: Forbidden for url: https://www.bleepingcomputer.com/feed/"
-    }
-  ]
+  "crawl_failures": []
 }

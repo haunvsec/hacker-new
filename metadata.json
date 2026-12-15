@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T08:05:25.561758Z",
+  "updated_at": "2026-12-15T09:09:15.498810Z",
   "article_count": 50,
   "sources": {
     "thehackernews": {
@@ -14,5 +14,10 @@
       "selector": "a.nmic"
     }
   },
-  "crawl_failures": []
+  "crawl_failures": [
+    {
+      "source": "bleepingcomputer",
+      "error": "HTTPSConnectionPool(host='www.bleepingcomputer.com', port=443): Read timed out. (read timeout=45)"
+    }
+  ]
 }

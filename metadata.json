@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T09:09:15.498810Z",
-  "article_count": 50,
+  "updated_at": "2026-12-15T14:12:01.532270Z",
+  "article_count": 52,
   "sources": {
     "thehackernews": {
       "name": "The Hacker News",
@@ -17,7 +17,7 @@
   "crawl_failures": [
     {
       "source": "bleepingcomputer",
-      "error": "HTTPSConnectionPool(host='www.bleepingcomputer.com', port=443): Read timed out. (read timeout=45)"
+      "error": "403 Client Error: Forbidden for url: https://www.bleepingcomputer.com/news/security/"
     }
   ]
 }

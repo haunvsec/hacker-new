@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T07:58:36.256399Z",
-  "article_count": 1876,
+  "updated_at": "2026-12-15T08:05:25.561758Z",
+  "article_count": 50,
   "sources": {
     "thehackernews": {
       "name": "The Hacker News",
@@ -12,20 +12,7 @@
       "name": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/",
       "selector": "a.nmic"
-    },
-    "cisa_kev": {
-      "name": "CISA KEV",
-      "url": "https://cisagov.github.io/kev-data/known_exploited_vulnerabilities.json",
-      "catalog_version": "2026.12.11",
-      "date_released": "2026-12-11T20:18:40.5654Z",
-      "count": 1826,
-      "download_url": "https://cisagov.github.io/kev-data/known_exploited_vulnerabilities.json"
     }
   },
-  "crawl_failures": [
-    {
-      "source": "bleepingcomputer",
-      "error": "403 Client Error: Forbidden for url: https://www.bleepingcomputer.com/news/security/"
-    }
-  ]
+  "crawl_failures": []
 }

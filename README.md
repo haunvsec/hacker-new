@@ -13,7 +13,7 @@ The crawler keeps only articles whose title or feed summary mentions a vulnerabi
 
 ## File layout
 
-- `articles-YYYY-MM.jsonl`: one JSON object per line, grouped by publication month; stable IDs deduplicate by `(source, url)`.
+- `news-YYYY-MM.jsonl`: one JSON object per line, grouped by publication month; stable IDs deduplicate by `(source, url)`.
 - `metadata.json`: crawl timestamp, record count, feed registry, and per-source crawl failures.
 - `schema/article.schema.json`: machine-readable record contract.
 
@@ -31,4 +31,6 @@ From the parent crawler repository:
 python3 src/crawl_security_news.py --output-dir hacker-new
 ```
 
-The job uses public RSS feeds and needs Python `requests`. Commit and push the generated JSONL and metadata from this repository after reviewing crawl failures.
+The job uses public news pages and needs Python `requests`. Commit and push the generated JSONL and metadata from this repository after reviewing crawl failures.
+
+CISA KEV is maintained separately in the [CISA repository](https://github.com/CISAGov/kev-data).

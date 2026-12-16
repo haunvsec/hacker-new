@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T13:08:14.428490Z",
-  "article_count": 55,
+  "updated_at": "2026-12-16T14:38:02.255785Z",
+  "article_count": 57,
   "sources": {
     "thehackernews": {
       "name": "The Hacker News",
@@ -15,10 +15,6 @@
     }
   },
   "crawl_failures": [
-    {
-      "source": "thehackernews",
-      "error": "('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))"
-    },
     {
       "source": "bleepingcomputer",
       "error": "403 Client Error: Forbidden for url: https://www.bleepingcomputer.com/news/security/"

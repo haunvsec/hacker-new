@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T09:29:50.516402Z",
-  "article_count": 87,
+  "updated_at": "2026-12-24T18:45:23.075869Z",
+  "article_count": 89,
   "sources": {
     "thehackernews": {
       "name": "The Hacker News",
@@ -14,10 +14,5 @@
       "selector": "a.nmic"
     }
   },
-  "crawl_failures": [
-    {
-      "source": "bleepingcomputer",
-      "error": "403 Client Error: Forbidden for url: https://www.bleepingcomputer.com/news/security/"
-    }
-  ]
+  "crawl_failures": []
 }
